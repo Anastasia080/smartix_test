@@ -1,0 +1,395 @@
+{
+  "groups": [
+    {
+      "id": 1,
+      "idParent": null,
+      "name": "Бытовая техника",
+      "logo": ""
+    },
+    {
+      "id": 2,
+      "idParent": 1,
+      "name": "Техника для кухни",
+      "logo": ""
+    },
+    {
+      "id": 3,
+      "idParent": 1,
+      "name": "Техника для дома",
+      "logo": ""
+    },
+    {
+      "id": 4,
+      "idParent": null,
+      "name": "Красота и здоровье",
+      "logo": ""
+    },
+    {
+      "id": 5,
+      "idParent": 4,
+      "name": "Косметика",
+      "logo": ""
+    },
+    {
+      "id": 6,
+      "idParent": 4,
+      "name": "Уход за волосами",
+      "logo": ""
+    },
+    {
+      "id": 7,
+      "idParent": 4,
+      "name": "Уход за телом",
+      "logo": ""
+    },
+    {
+      "id": 8,
+      "idParent": 4,
+      "name": "Уход за лицом",
+      "logo": ""
+    },
+    {
+      "id": 9,
+      "idParent": null,
+      "name": "Товары для дома",
+      "logo": ""
+    },
+    {
+      "id": 10,
+      "idParent": 9,
+      "name": "Декор и интерьер",
+      "logo": ""
+    },
+    {
+      "id": 11,
+      "idParent": 9,
+      "name": "Освещение",
+      "logo": ""
+    }
+  ],
+  "items": [
+    {
+      "id": 100,
+      "idGroup": 5,
+      "product": {
+        "id": 1,
+        "name": "Тональный крем Maybelline",
+        "price": 159900,
+        "description": "Тональный крем с эффектом сияния, 30 мл",
+        "weight": 0.03,
+        "unitType": "кг"
+      }
+    },
+    {
+      "id": 101,
+      "idGroup": 5,
+      "product": {
+        "id": 2,
+        "name": "Палетка теней NYX",
+        "price": 329900,
+        "description": "Палетка из 16 оттенков для создания дневного и вечернего макияжа",
+        "weight": 0.15
+      }
+    },
+    {
+      "id": 102,
+      "idGroup": 5,
+      "product": {
+        "id": 3,
+        "name": "Тушь для ресниц L'Oreal",
+        "price": 89900,
+        "description": "Объемная тушь с эффектом нарощенных ресниц",
+        "weight": 0.02,
+        "unitType": "кг"
+      }
+    },
+    {
+      "id": 103,
+      "idGroup": 6,
+      "product": {
+        "id": 4,
+        "name": "Шампунь Elseve",
+        "price": 49900,
+        "description": "Восстанавливающий шампунь для поврежденных волос",
+        "weight": 0.4,
+        "unitType": "л"
+      }
+    },
+    {
+      "id": 104,
+      "idGroup": 6,
+      "product": {
+        "id": 5,
+        "name": "Кондиционер Pantene",
+        "price": 54900,
+        "description": "Увлажняющий кондиционер для гладкости волос",
+        "weight": 0.36,
+        "unitType": "л"
+      }
+    },
+    {
+      "id": 105,
+      "idGroup": 6,
+      "product": {
+        "id": 6,
+        "name": "Маска для волос Gliss Kur",
+        "price": 69900,
+        "description": "Интенсивно восстанавливающая маска с кератином",
+        "weight": 0.3,
+        "unitType": "л"
+      }
+    },
+    {
+      "id": 106,
+      "idGroup": 7,
+      "product": {
+        "id": 7,
+        "name": "Гель для душа Nivea",
+        "price": 29900,
+        "description": "Увлажняющий гель для душа с маслом миндаля",
+        "weight": 0.25,
+        "unitType": "л"
+      }
+    },
+    {
+      "id": 107,
+      "idGroup": 7,
+      "product": {
+        "id": 8,
+        "name": "Скраб для тела Organic Shop",
+        "price": 39900,
+        "description": "Кофейный скраб для тела, отшелушивание и тонус",
+        "weight": 0.2,
+        "unitType": "кг"
+      }
+    },
+    {
+      "id": 108,
+      "idGroup": 7,
+      "product": {
+        "id": 9,
+        "name": "Лосьон для тела Johnson's",
+        "price": 35900,
+        "description": "Увлажняющий лосьон с экстрактом ромашки",
+        "weight": 0.4,
+        "unitType": "л"
+      }
+    },
+    {
+      "id": 109,
+      "idGroup": 8,
+      "product": {
+        "id": 10,
+        "name": "Крем для лица Garnier",
+        "price": 59900,
+        "description": "Увлажняющий крем с гиалуроновой кислотой",
+        "weight": 0.05,
+        "unitType": "кг"
+      }
+    },
+    {
+      "id": 110,
+      "idGroup": 8,
+      "product": {
+        "id": 11,
+        "name": "Сыворотка для лица The Ordinary",
+        "price": 159900,
+        "description": "Сыворотка с ниацинамидом и цинком",
+        "weight": 0.03,
+        "unitType": "л"
+      }
+    },
+    {
+      "id": 111,
+      "idGroup": 8,
+      "product": {
+        "id": 12,
+        "name": "Тоник для лица Bioderma",
+        "price": 139900,
+        "description": "Успокаивающий тоник для чувствительной кожи",
+        "weight": 0.25,
+        "unitType": "л"
+      }
+    },
+    {
+      "id": 112,
+      "idGroup": 2,
+      "product": {
+        "id": 13,
+        "name": "Микроволновая печь Samsung",
+        "price": 899900,
+        "description": "Микроволновая печь с грилем",
+        "weight": 12,
+        "unitType": "кг"
+      }
+    },
+    {
+      "id": 113,
+      "idGroup": 2,
+      "product": {
+        "id": 14,
+        "name": "Мультиварка Redmond",
+        "price": 649900,
+        "description": "Мультиварка с 12 программами приготовления",
+        "weight": 4.5,
+        "unitType": "кг"
+      }
+    },
+    {
+      "id": 114,
+      "idGroup": 2,
+      "product": {
+        "id": 15,
+        "name": "Кофемашина De'Longhi",
+        "price": 2499900,
+        "description": "Автоматическая кофемашина с капучинатором",
+        "weight": 7.2,
+        "unitType": "кг"
+      }
+    },
+    {
+      "id": 115,
+      "idGroup": 3,
+      "product": {
+        "id": 16,
+        "name": "Пылесос Dyson V15",
+        "price": 4999900,
+        "description": "Беспроводной пылесос с лазерной подсветкой",
+        "weight": 2.9,
+        "unitType": "кг"
+      }
+    },
+    {
+      "id": 116,
+      "idGroup": 3,
+      "product": {
+        "id": 17,
+        "name": "Увлажнитель воздуха Polaris",
+        "price": 299900,
+        "description": "Ультразвуковой увлажнитель воздуха, 4 литра",
+        "weight": 1.8,
+        "unitType": "кг"
+      }
+    },
+    {
+      "id": 117,
+      "idGroup": 3,
+      "product": {
+        "id": 18,
+        "name": "Вентилятор Stadler Form",
+        "price": 899900,
+        "description": "Напольный вентилятор, тихая работа",
+        "weight": 3.2,
+        "unitType": "кг"
+      }
+    },
+    {
+      "id": 118,
+      "idGroup": 10,
+      "product": {
+        "id": 19,
+        "name": "Набор свечей HomeScent",
+        "price": 159900,
+        "description": "3 ароматические свечи в подарочной упаковке",
+        "weight": 0.6,
+        "unitType": "кг"
+      }
+    },
+    {
+      "id": 119,
+      "idGroup": 10,
+      "product": {
+        "id": 20,
+        "name": "Картина модульная ArtWall",
+        "price": 349900,
+        "description": "Модульная картина из 3 частей, пейзаж",
+        "weight": 2.5,
+        "unitType": "кг"
+      }
+    },
+    {
+      "id": 120,
+      "idGroup": 10,
+      "product": {
+        "id": 21,
+        "name": "Ваза напольная Ceramica",
+        "price": 389900,
+        "description": "Керамическая напольная ваза, высота 50 см",
+        "weight": 4.2,
+        "unitType": "кг"
+      }
+    },
+    {
+      "id": 121,
+      "idGroup": 11,
+      "product": {
+        "id": 22,
+        "name": "LED-лампа Xiaomi",
+        "price": 129900,
+        "description": "Умная LED-лампа, управление с телефона",
+        "weight": 0.2,
+        "unitType": "кг"
+      }
+    },
+    {
+      "id": 122,
+      "idGroup": 11,
+      "product": {
+        "id": 23,
+        "name": "Торшер IKEA",
+        "price": 279900,
+        "description": "Напольный торшер с регулировкой наклона",
+        "weight": 3.1,
+        "unitType": "кг"
+      }
+    },
+    {
+      "id": 123,
+      "idGroup": 11,
+      "product": {
+        "id": 24,
+        "name": "Бра Eglo",
+        "price": 189900,
+        "description": "Настенное бра золотого цвета, 2 лампы",
+        "weight": 1.4,
+        "unitType": "кг"
+      }
+    },
+    {
+      "id": 124,
+      "idGroup": 2,
+      "product": {
+        "id": 25,
+        "name": "Холодильник LG GC-B247",
+        "price": 8499900,
+        "description": "Двухкамерный холодильник с линейным компрессором",
+        "weight": 72,
+        "unitType": "кг"
+      }
+    },
+    {
+      "id": 125,
+      "idGroup": 3,
+      "product": {
+        "id": 26,
+        "name": "Стиральная машина Bosch",
+        "price": 4599900,
+        "description": "Стиральная машина с загрузкой 8 кг, сушка",
+        "weight": 72,
+        "unitType": "кг"
+      }
+    },
+    {
+      "id": 126,
+      "idGroup": 2,
+      "product": {
+        "id": 27,
+        "name": "Посудомоечная машина Siemens",
+        "price": 5499900,
+        "description": "Встраиваемая посудомоечная машина, 12 комплектов",
+        "weight": 38,
+        "unitType": "кг"
+      }
+    }
+  ]
+}
